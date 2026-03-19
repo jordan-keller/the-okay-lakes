@@ -1,9 +1,6 @@
 ---
 extends: _layouts.lyric
 section: content
-title: "A Cross on a Gravel Road"
-album: "Redshift"
-image: "/assets/img/song-arts/a-cross-on-a-gravel-road.jpg"
 track: 1
 ---
 
