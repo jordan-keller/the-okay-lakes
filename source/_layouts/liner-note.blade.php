@@ -1,14 +1,20 @@
 @extends('_layouts.main')
 
-@section('body')
 @php $song = $page->songs[$page->getFilename()] @endphp
+@section('bg_image', $song['bg'] ?? '')
+
+@section('body')
+@section('bg_image', $song['bg'] ?? '')
+@php $song = $page->songs[$page->getFilename()] @endphp
+
+<x-wrappers.contained>
 <article class="liner-notes">
 
     <header class="liner-notes__header">
         <img
             src="{{ $song['image'] }}"
             alt="{{ $song['title'] }} album art"
-            class="liner-notes__art"
+            class="liner-notes__art max-w-1/2"
         >
         <div class="liner-notes__meta">
             <p class="liner-notes__album">{{ $song['album'] }}</p>
@@ -22,4 +28,5 @@
     </div>
 
 </article>
+</x-contained>
 @endsection

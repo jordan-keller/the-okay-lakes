@@ -1,4 +1,4 @@
-<div class="bg-black/40 backdrop-blur-sm flex-1 flex flex-col p-0 py-6" style="background: 
+<div class="bg-red/40 backdrop-blur-sm flex-1 flex flex-col p-0 py-6" style="background: 
   /* TOP and BOTTOM feathering */
   linear-gradient(to bottom, 
     rgba(0, 0, 0, 0) 0%,           /* TOP: transparent at top */
@@ -15,3 +15,4 @@
   );">
     {{ $slot }}
 </div>
+

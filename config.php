@@ -127,6 +127,8 @@ return [
         ],
     ],
 
+    'notes' => require __DIR__ . '/source/_data/notes.php',
+
     'collections' => [
         'posts' => [
             'author' => 'Author Name',
