@@ -18,11 +18,12 @@ bg_image: /assets/img/layout_bg.jpg
   style="mask-image: linear-gradient(to bottom, transparent 0%, black 10%, black 90%, transparent 100%), linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 10%, black 90%, transparent 100%), linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%); -webkit-mask-composite: source-in; mask-composite: intersect;"
 >
 <a href="/home">
-  <div class="absolute inset-0 z-10 flex items-center justify-center">
-    @include('_partials.lockup')
+<div class="absolute inset-0 z-10 flex items-center justify-center" style="animation: breathe 20s ease-in-out infinite;">  @include('_partials.lockup')
   </div>
   </a>
 
 </div>
+
+    @include('_partials.bg-music')
 
 @endsection

@@ -1,11 +1,15 @@
+// main.js
 import Alpine from "alpinejs";
 import Fuse from "fuse.js";
+import "./bg-music.js";
 
 window.Fuse = Fuse;
 window.Alpine = Alpine;
 
+// Start Alpine
 Alpine.start();
 
+// Progress bar code
 const progressBar = document.getElementById("progress-bar");
 
 if (progressBar) {

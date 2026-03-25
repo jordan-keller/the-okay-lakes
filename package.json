@@ -17,6 +17,7 @@
     "vite": "^6.2.1"
   },
   "dependencies": {
-    "@fontsource-variable/eb-garamond": "^5.2.7"
+    "@fontsource-variable/eb-garamond": "^5.2.7",
+    "howler": "^2.2.4"
   }
 }
