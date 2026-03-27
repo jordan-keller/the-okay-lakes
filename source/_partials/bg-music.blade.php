@@ -1,7 +1,7 @@
 <div x-data="bgMusic" x-init="init()" x-on:destroy="destroy()">
     <button 
         @click="toggle()"
-        class="fixed bottom-6 right-6 z-50 p-3 bg-black/50 backdrop-blur-sm rounded-full text-white hover:bg-black/70 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-white/50"
+        class="fixed top-6 right-6 z-50 p-3 bg-bg/50  backdrop-blur-sm rounded-full text-white hover:bg-[var(--link)] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-white/50"
         :aria-label="isPlaying ? 'Mute background music' : 'Play background music'"
     >
         <!-- Sound On Icon -->

@@ -16,6 +16,7 @@ return [
     ],
 
     'nav' => [
+        ['href' => '/redshift',  'label' => 'Redshift'],
         ['href' => '/about',  'label' => 'About'],
         ['href' => '/lyrics', 'label' => 'Lyrics'],
         ['href' => '/videos', 'label' => 'Videos'],
@@ -126,6 +127,8 @@ return [
             'category' => null,
         ],
     ],
+
+    'slides' => require 'source/_data/slides.php',
 
     'notes' => require __DIR__ . '/source/_data/notes.php',
 

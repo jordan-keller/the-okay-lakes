@@ -49,3 +49,44 @@ if (progressBar) {
     progressBar.style.width = scrollPercent + "%";
   });
 }
+
+{
+  (function () {
+    const img = document.querySelector("[data-parallax]");
+    if (!img) return;
+
+    let cx = window.innerWidth / 2;
+    let cy = window.innerHeight / 2;
+    let current = { x: 0, y: 0 };
+    let target = { x: 0, y: 0 };
+    let raf;
+
+    window.addEventListener("resize", () => {
+      cx = window.innerWidth / 2;
+      cy = window.innerHeight / 2;
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      // Normalize -1 to +1 from center
+      const nx = (e.clientX - cx) / cx;
+      const ny = (e.clientY - cy) / cy;
+
+      // Repel: image moves opposite to mouse, max ±5px
+      target.x = nx * -5;
+      target.y = ny * -5;
+    });
+
+    function lerp(a, b, t) {
+      return a + (b - a) * t;
+    }
+
+    function tick() {
+      current.x = lerp(current.x, target.x, 0.06);
+      current.y = lerp(current.y, target.y, 0.06);
+      img.style.transform = `translate(${current.x.toFixed(2)}px, ${current.y.toFixed(2)}px)`;
+      raf = requestAnimationFrame(tick);
+    }
+
+    tick();
+  })();
+}
