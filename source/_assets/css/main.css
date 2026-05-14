@@ -171,3 +171,69 @@ pre[class*="language-"] {
 .style .token.string {
   background: transparent;
 }
+
+.quote-block {
+  margin: 0;
+}
+
+.quote {
+  @apply text-2xl leading-7;
+  ; 
+}
+
+.quote-attribution {
+  @apply text-sm leading-6 p-6 pt-0 text-gray-600;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.quote-author {
+  @apply text-[var(--text)]/75 text-lg;
+}
+
+.quote-author::before {
+  content: "— ";
+}
+
+.quote-work {
+  @apply italic text-[var(--text)]/75 text-lg;
+}
+
+.quote mark {
+    @apply bg-[var(--link)];
+}
+
+mark {
+    @apply bg-[var(--link)] text-[var(--bg)] px-1 py-0.5;
+}
+
+blockquote {
+    @apply border-l-1 border-[var(--link)] p-6 font-title;
+}
+
+.editorial-copy-block {
+  columns: 1;
+  column-gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .editorial-copy-block {
+    columns: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .editorial-copy-block {
+    columns: 3;
+  }
+}
+
+.editorial-copy-block p:first-of-type {
+  text-indent: 0;
+}
+
+.editorial-copy-block p {
+  @apply text-justify leading-relaxed;
+  text-indent: 1.5rem;
+}

@@ -1,7 +1,7 @@
 // main.js
-import Alpine from "alpinejs";
-import Fuse from "fuse.js";
-import "./bg-music.js";
+import Alpine from 'alpinejs';
+import Fuse from 'fuse.js';
+import './bg-music.js';
 
 window.Fuse = Fuse;
 window.Alpine = Alpine;
@@ -10,18 +10,18 @@ window.Alpine = Alpine;
 Alpine.start();
 
 // Progress bar code
-const progressBar = document.getElementById("progress-bar");
+const progressBar = document.getElementById('progress-bar');
 
 if (progressBar) {
-  progressBar.style.position = "fixed";
-  progressBar.style.bottom = "0";
-  progressBar.style.left = "0";
-  progressBar.style.height = "2px";
-  progressBar.style.zIndex = "9999";
-  progressBar.style.pointerEvents = "none";
-  progressBar.style.mixBlendMode = "screen";
+  progressBar.style.position = 'fixed';
+  progressBar.style.bottom = '0';
+  progressBar.style.left = '0';
+  progressBar.style.height = '2px';
+  progressBar.style.zIndex = '9999';
+  progressBar.style.pointerEvents = 'none';
+  progressBar.style.mixBlendMode = 'screen';
 
-  window.addEventListener("scroll", () => {
+  window.addEventListener('scroll', () => {
     const windowHeight = window.innerHeight;
     const documentHeight = document.documentElement.scrollHeight;
     const scrollTop = window.scrollY;
@@ -46,13 +46,13 @@ if (progressBar) {
       rgba(255, 255, 255, ${opacity}) ${featherStart}%, 
       rgba(255, 255, 255, ${opacity * 0.5}) ${featherMid}%, 
       rgba(255, 255, 255, 0) 100%)`;
-    progressBar.style.width = scrollPercent + "%";
+    progressBar.style.width = scrollPercent + '%';
   });
 }
 
 {
   (function () {
-    const img = document.querySelector("[data-parallax]");
+    const img = document.querySelector('[data-parallax]');
     if (!img) return;
 
     let cx = window.innerWidth / 2;
@@ -61,12 +61,12 @@ if (progressBar) {
     let target = { x: 0, y: 0 };
     let raf;
 
-    window.addEventListener("resize", () => {
+    window.addEventListener('resize', () => {
       cx = window.innerWidth / 2;
       cy = window.innerHeight / 2;
     });
 
-    window.addEventListener("mousemove", (e) => {
+    window.addEventListener('mousemove', (e) => {
       // Normalize -1 to +1 from center
       const nx = (e.clientX - cx) / cx;
       const ny = (e.clientY - cy) / cy;

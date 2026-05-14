@@ -1,7 +1,7 @@
 // bg-music.js
 
-document.addEventListener("alpine:init", () => {
-  Alpine.data("bgMusic", () => ({
+document.addEventListener('alpine:init', () => {
+  Alpine.data('bgMusic', () => ({
     audio: null,
     isPlaying: false,
     isLoaded: false,
@@ -11,19 +11,19 @@ document.addEventListener("alpine:init", () => {
 
     init() {
       // Create audio element
-      this.audio = new Audio("/assets/audio/graves-of-the-glaciers.wav");
+      this.audio = new Audio('/assets/audio/graves-of-the-glaciers.wav');
       this.audio.loop = true;
       this.audio.volume = 0;
 
       // Set up event listeners
-      this.audio.addEventListener("canplaythrough", () => {
+      this.audio.addEventListener('canplaythrough', () => {
         this.isLoaded = true;
-        console.log("Audio loaded");
+        console.log('Audio loaded');
       });
 
-      this.audio.addEventListener("error", (e) => {
-        console.error("Error loading audio:", e);
-        this.showError("Failed to load background music");
+      this.audio.addEventListener('error', (e) => {
+        console.error('Error loading audio:', e);
+        this.showError('Failed to load background music');
       });
 
       // Check if audio is already loaded
@@ -50,9 +50,7 @@ document.addEventListener("alpine:init", () => {
 
         // Easing function for smoother fade
         const easeProgress =
-          progress < 0.5
-            ? 2 * progress * progress
-            : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+          progress < 0.5 ? 2 * progress * progress : 1 - Math.pow(-2 * progress + 2, 2) / 2;
 
         this.audio.volume = startVolume + difference * easeProgress;
 
@@ -69,7 +67,7 @@ document.addEventListener("alpine:init", () => {
 
     play() {
       if (!this.audio || !this.isLoaded) {
-        this.showError("Audio not ready yet");
+        this.showError('Audio not ready yet');
         return;
       }
 
@@ -82,8 +80,8 @@ document.addEventListener("alpine:init", () => {
             this.isPlaying = true;
           })
           .catch((error) => {
-            console.error("Playback failed:", error);
-            this.showError("Click to enable background music");
+            console.error('Playback failed:', error);
+            this.showError('Click to enable background music');
             this.isPlaying = false;
           });
       }
@@ -108,9 +106,9 @@ document.addEventListener("alpine:init", () => {
 
     showError(message) {
       // Create toast notification
-      const toast = document.createElement("div");
+      const toast = document.createElement('div');
       toast.className =
-        "fixed bottom-24 right-6 z-50 bg-red-500 text-white px-4 py-2 rounded-lg shadow-lg text-sm animate-fade-in-out";
+        'fixed bottom-24 right-6 z-50 bg-red-500 text-white px-4 py-2 rounded-lg shadow-lg text-sm animate-fade-in-out';
       toast.textContent = message;
       document.body.appendChild(toast);
 

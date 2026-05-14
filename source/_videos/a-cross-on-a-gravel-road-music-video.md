@@ -1,8 +1,8 @@
 ---
-title: "A Cross on a Gravel Road"
-type: "Music Video"
-youtube_id: "bijZX5KM2KQ"
-date: "2023-10-03"
+title: 'A Cross on a Gravel Road'
+type: 'Music Video'
+youtube_id: 'bijZX5KM2KQ'
+date: '2023-10-03'
 description: 'The official video for "A Cross on a Gravel Road" by The Okay Lakes off the album "Redshift".'
 ---
 
