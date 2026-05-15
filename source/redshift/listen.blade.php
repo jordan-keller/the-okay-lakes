@@ -1,19 +1,21 @@
 ---
 title: Listen
 description: Listen to "Redshift"
+bg_image: '/assets/img/layout_bg.jpg'
 ---
 @extends('_layouts.main')
 
 @section('body')
 
-<div class="flex-row md:flex-col sm:flex-col">
-    <div class="flex-1 justify-center mb-8">
+<x-wrappers.contained>
+<div class="flex-col lg:flex-row flex items-center justify-between gap-3">
+    <div class="flex-[1] justify-center mb-8">
       <iframe class="mx-auto" style="border: 1; width: 350px; height: 786px;" src="https://bandcamp.com/EmbeddedPlayer/album=1797150013/size=large/bgcol=ffffff/linkcol=0687f5/transparent=true/" seamless></iframe>
    </div>
    
    <!-- Buttons container -->
-   <div class="flex-1">
-      <div class="grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 justify-center items-center h-full w-auto text-nowrap">
+   <div class="flex-[1]">
+      <div class="grid justify-center items-center h-full w-auto text-nowrap">
 
          <a href="https://open.spotify.com/album/7GT5DxaF3ajXzKgt5Z78cA?si=lFTBAoBDTLqkkjvRiN4UjQ" 
             target="_blank" 
@@ -41,5 +43,6 @@ description: Listen to "Redshift"
       </div>
    </div>
 </div>
+      </x-wrappers.contained>
     
 @endsection

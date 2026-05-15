@@ -37,7 +37,7 @@
 </x-wrappers.editorial-copy-block>
 
       <x-wrappers.full>
-    @include('_components/video-embed', [
+    @include('_components.video-embed', [
         'youtube_id' => 'OE4zkQCTFvE',
         'title' => 'Redshift Album Trailer'
     ])
@@ -100,7 +100,7 @@
 
       <x-wrappers.full>
     {{-- Video 2: Cross Music Video --}}
-    @include('_components/video-embed', [
+    @include('_components.video-embed', [
         'youtube_id' => 'bijZX5KM2KQ',
         'title' => 'Cross Music Video'
     ])

@@ -1,6 +1,8 @@
 {{-- Credits Section Component --}}
-<div class="w-1/2 bg-red-500">
-credits chunk
+<div class="w-full h-screen">
+@include('_nav.menu')
 
+- Listen
+- Lyric Booklet
 </div>
 

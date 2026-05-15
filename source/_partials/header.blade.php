@@ -1,4 +1,4 @@
-<header class="flex flex-row bg-gradient-to-b to-transparent from-[var(--bg)]/80 items-start " role="banner">
+<header class="flex flex-row items-start p-3" role="banner">
             <span class="flex-1 max-w-8xl text-left lg:items-end">
                 <div class="text-left align-bottom">
                     <a href="/" title="{{ $page->siteName }} home">

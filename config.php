@@ -129,7 +129,7 @@ return [
     ],
 
     'slides' => require 'source/_data/slides.php',
-
+    'landing' => require 'source/_data/landing.php',
     'notes' => require __DIR__ . '/source/_data/notes.php',
 
     'collections' => [
